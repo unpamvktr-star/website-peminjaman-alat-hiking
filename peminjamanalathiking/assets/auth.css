@@ -1,0 +1,15 @@
+/* Overrides for Login & Register pages only */
+.section.auth { background: var(--light); min-height: calc(100vh - 70px); }
+.auth .container { display:grid; grid-template-columns: 1fr 1fr; gap:0; align-items:stretch; min-height: calc(100vh - 70px); max-width:none; width:100%; padding:0; }
+.auth .panel { max-width:none; width:100%; margin:0; padding:32px; }
+.auth .form { max-width:100%; margin:0; }
+.auth-illustration { border-radius:0; background:linear-gradient(180deg, rgba(0,0,0,.20), rgba(0,0,0,.20)), url('mount.jpg'); background-size:cover; background-position:center; width:100%; height:100%; min-height:420px; }
+
+@media (max-width: 768px) {
+  .auth .panel { padding:24px; }
+}
+
+@media (max-width: 480px) {
+  .auth .container { grid-template-columns: 1fr; }
+  .auth-illustration { display:none; }
+}
